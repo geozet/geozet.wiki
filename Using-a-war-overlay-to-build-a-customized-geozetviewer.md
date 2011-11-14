@@ -1,7 +1,8 @@
 **TODO** _Will describe a way to use a skinny war to overlay on the geozet viewer war to make a customized version to suit your deployment_
 
 ## requirements
-* basic Maven knowledge
+* basic [Maven](http://maven.apache.org/users/index.html) knowledge
+* 
 
 ## procedure
 ### create your war project
@@ -39,3 +40,10 @@ Your pom.xml should already have the ```maven-war-plugin``` defined, this now ne
 	...
 		</configuration>
 	</plugin>
+
+### run a build
+Use the Maven command to create a build, this is mostly to see if things are working properly before you start modifying.
+```mvn install``` should give you a repackaged .war file ```mvn jetty:run```should fire up the [Jetty](http://jetty.codehaus.org/jetty/) servlet container for you to [point your browser at](http://localhost:8020/).
+
+## Make your modifications
+
