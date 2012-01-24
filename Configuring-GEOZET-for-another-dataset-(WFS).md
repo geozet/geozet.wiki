@@ -1,23 +1,26 @@
 # How to configure another dataset/featuretype
 This page describes the necessary steps for configuring GEOZET with another dataset. We use a working example for this, running at: http://nieuwsinkaart.nl/geozetnijmegen/
 
-_Note (20 January): this page is work in progress and for now provides some nts for the configuration. More details will follow._
+_Note (20 January): this page is work in progress and for now provides some hints for the configuration. More details will follow._
 
 ## Knowledge / skills
 Although the most steps are not very complicated, it is recommended to have at least some knowledge of:
-* JavaScript and preferably OpenLayers
-* Java, Java Server Pages (JSP) and how to deploy an application, building with Maven.
-* HTML and CSS (and maybe how to create / adept images)
-* configuring a WFS.
+1. JavaScript and preferably OpenLayers
+2. Java, Java Server Pages (JSP) and how to deploy an application, building with Maven.
+3. HTML and CSS (and maybe how to create / adept images)
+4. configuring a WFS.
+And in general: knowledge of webservers and HTTP is useful, for example if you have to integrate GEOZET in a CMS for example.
+
 ## Prerequisites:
 1. a servlet container on a webserver, e.g. Tomcat
 2. a running WFS
 3. the code of GEOZET, see https://github.com/geozet/geozet/blob/master/README how to get the code and build it
 
-Check out the documentation at http://geozet.github.com/geozet/ as well.
+And check out the documentation at http://geozet.github.com/geozet/ as well.
+
 ## Example
 For this description, we use an existing example, a prototype. Running at http://nieuwsinkaart.nl/geozetnijmegen/.
-This is a prototype, so not all functionality is used, but is serves as a good example for the configuration of another featuretype.
+This is a prototype, so not all functionality is used, but it serves as a good example for the configuration of another featuretype.
 ## Steps
 ### configure the featuretypes in the WFS
 1. For the application, at least a featuretype with the dataset is needed. In this case a feature looks like this: 
@@ -51,7 +54,7 @@ The file static/settings.js (or whatever location you use), contains the setting
 3. contents of the popups (in ExtJS template)
 4. application text strings
 5. (optional) the featuretype for serverside clusters
-6. the configuration for the backgroundmap (no need to change if you are satisfied with PDOK's backroundmap for the Netherlands)
+6. the configuration for the backgroundmap (no need to change if you are satisfied with PDOK's backgroundmap for the Netherlands)
 7. optional: the URL for the geocoder. 
 8. optional: changing the map size
 9. optional: switch on/off some functions, for example: zoomin/out using mouse scroll.
