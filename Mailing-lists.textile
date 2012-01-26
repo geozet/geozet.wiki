@@ -3,6 +3,6 @@
 <li>The "geozet-devel":https://lists.sourceforge.net/lists/listinfo/geozet-devel mailing list is for people who would like to contribute to Geozet.</li>
 </ul>
 
-To subscribe to a mailing list send a message to either "geozet-devel-request@lists.sourceforge.net":mailto:geozet-devel-request@lists.sourceforge.net?subject=subscribe for the developers list or "geozet-devel-request@lists.sourceforge.net":mailto:geozet-devel-request@lists.sourceforge.net?subject=subscribe for the users list with the subject subscribe or post the form that the respective links above point to. 
+To subscribe to a mailing list send a message to either "geozet-devel-request@lists.sourceforge.net":mailto:geozet-devel-request@lists.sourceforge.net?subject=subscribe for the developers list or "geozet-devel-request@lists.sourceforge.net":mailto:geozet-devel-request@lists.sourceforge.net?subject=subscribe for the users list with the subject "subscribe" or post the form that the respective links above point to. 
 
 The links above also give information on how to unsubscribe as well as access to the archives.
