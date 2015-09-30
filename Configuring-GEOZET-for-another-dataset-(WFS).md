@@ -2,6 +2,7 @@
 This page describes the necessary steps for configuring GEOZET with another dataset. We use a working example for this, running at: http://nieuwsinkaart.nl/geozetnijmegen/
 
 _Note (20 January): this page is work in progress and for now provides some hints for the configuration. More details will follow._
+_Note (30 september 2015): the example url http://nieuwsinkaart.nl/geozetnijmegen/ doesn't work any more. The other information on this page should still be accurate._
 
 ## Knowledge / skills
 Although the most steps are not very complicated, it is recommended to have at least some knowledge of:
